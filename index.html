@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADADEM Gayrimenkul | Adapazarı Sakarya Gayrimenkul Danışmanlığı</title>
+  <meta name="description"
+    content="ADADEM Gayrimenkul — Adapazarı / Sakarya'da satılık ve kiralık daire, gayrimenkul danışmanlığı. Güncel ilanlarımız sahibinden.com mağazamızda." />
+  <link rel="icon" href="./img/adadem-logo.png" type="image/png" />
+
+  <!--* Yazı tipleri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Playfair+Display:wght@400&display=swap"
+    rel="stylesheet" />
+  <!--* Bootstrap + ikonlar -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!--* Üst şerit -->
+  <div class="topbar">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <span><i class="bi bi-geo-alt"></i><span data-firma="kisaAdres"></span></span>
+      <span class="d-flex gap-4">
+        <a data-link="tel" href="#"><i class="bi bi-telephone"></i><span data-firma="telefon"></span></a>
+        <a data-link="instagram" href="#" target="_blank" rel="noopener" class="d-none d-sm-inline"><i
+            class="bi bi-instagram"></i>@adademgayrimenkul</a>
+      </span>
+    </div>
+  </div>
+
+  <!--* Header -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand" href="#anasayfa">
+          <img src="./img/adadem-logo.png" class="brand-logo" alt="ADADEM Gayrimenkul" />
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Menüyü aç/kapat">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto text-center">
+            <li class="nav-item"><a class="nav-link active" href="#anasayfa">Anasayfa</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ofisimiz">Ofisimiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="#hakkimizda">Hakkımızda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#ekibimiz">Ekibimiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="#hizmetler">Hizmetler</a></li>
+            <li class="nav-item"><a class="nav-link" href="#iletisim">İletişim</a></li>
+          </ul>
+          <div class="text-center">
+            <a data-link="sahibinden" href="#" target="_blank" rel="noopener" class="btn-red">
+              <i class="bi bi-shop me-1"></i> Sahibinden Mağazamız
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!--* Hero -->
+  <section id="anasayfa" class="hero">
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slayt 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slayt 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slayt 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./img/home4.jpg" alt="Modern konut" />
+          <div class="hero-caption">
+            <div class="container">
+              <span class="kicker">Adapazarı · Sakarya</span>
+              <h1>ADADEM<br />Gayrimenkul</h1>
+              <p>Satılık ve kiralık gayrimenkulde güvenilir danışmanlık.</p>
+              <a href="#ofisimiz" class="btn-line light">Ofisimizi Görün</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./img/home7.jpg" alt="Aydınlık salon" />
+          <div class="hero-caption">
+            <div class="container">
+              <span class="kicker">Kiralık Daireler</span>
+              <h2>Aradığınız Evi<br />Birlikte Bulalım</h2>
+              <p>Bütçenize ve ihtiyacınıza uygun daireleri sizin için listeliyoruz.</p>
+              <a href="#iletisim" class="btn-line light">Bize Ulaşın</a>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="./img/home2.jpg" alt="Havuzlu konut" />
+          <div class="hero-caption">
+            <div class="container">
+              <span class="kicker">Mülk Sahiplerine</span>
+              <h2>Mülkünüzü<br />Doğru Fiyata Değerlendirin</h2>
+              <p>Satmak veya kiraya vermek istediğiniz mülk için bizimle iletişime geçin.</p>
+              <a href="#iletisim" class="btn-line light">İletişim</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Önceki</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Sonraki</span>
+      </button>
+    </div>
+  </section>
+
+  <!--* Hızlı erişim şeridi -->
+  <div class="quick-strip">
+    <div class="container">
+      <div class="row row-cols-1 row-cols-md-3 g-0">
+        <div class="col">
+          <a class="item" data-link="tel" href="#">
+            <i class="bi bi-telephone"></i>
+            <div><strong>Hemen Arayın</strong><span data-firma="telefon"></span></div>
+          </a>
+        </div>
+        <div class="col">
+          <a class="item" data-link="sahibinden" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-shop"></i>
+            <div><strong>Tüm İlanlarımız</strong><span>sahibinden.com mağazamızda</span></div>
+          </a>
+        </div>
+        <div class="col">
+          <a class="item" data-link="instagram" href="#" target="_blank" rel="noopener">
+            <i class="bi bi-instagram"></i>
+            <div><strong>Video Turlar</strong><span>Instagram'da bizi takip edin</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!--* Yeni ofisimiz (video) -->
+  <section class="section" id="ofisimiz">
+    <div class="container">
+      <h2 class="title-spaced">Yeni Ofisimiz</h2>
+      <div class="title-line"></div>
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-6">
+          <div class="office-video">
+            <video src="./img/ofis-tanitim.mp4" poster="./img/ofis-video-kapak.jpg" autoplay controls muted loop
+              playsinline preload="metadata" aria-label="ADADEM Gayrimenkul ofis tanıtım videosu"></video>
+          </div>
+        </div>
+        <div class="col-lg-6 ps-lg-4">
+          <h3 class="office-title">Adapazarı Yağcılar'daki yeni ofisimizde sizi bekliyoruz</h3>
+          <p class="lead-text">
+            Ekibimizi büyütürken müşterilerimizi daha rahat ağırlayabileceğimiz yeni ofisimize taşındık.
+            Ev arayışınızı, mülkünüzün değerlemesini ya da sözleşme sürecinizi bir çay eşliğinde,
+            sakin bir ortamda birlikte konuşalım.
+          </p>
+          <ul class="office-list">
+            <li><i class="bi bi-people"></i>Görüşme ve sözleşme işlemleri için toplantı alanı</li>
+            <li><i class="bi bi-cup-hot"></i>Misafirlerimiz için rahat bir oturma alanı</li>
+            <li><i class="bi bi-geo-alt"></i><span data-firma="adres"></span></li>
+          </ul>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a data-link="harita" href="#" target="_blank" rel="noopener" class="btn-red">Yol Tarifi Al</a>
+            <a data-link="tel" href="#" class="btn-line">Bizi Arayın</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--* Hakkımızda -->
+  <section class="section bg-paper about" id="hakkimizda">
+    <div class="container">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-lg-6">
+          <div class="about-img">
+            <img src="./img/ofis-dis-cephe.jpg" alt="ADADEM Gayrimenkul ofisinin dış cephesi, Adapazarı" loading="lazy" />
+          </div>
+        </div>
+        <div class="col-lg-6 ps-lg-5">
+          <h2>ADADEM Gayrimenkul</h2>
+          <p class="lead-text">
+            ADADEM Gayrimenkul, Adapazarı merkezli olarak Sakarya ve çevresinde gayrimenkul danışmanlığı
+            veren bir emlak ofisidir. Satılık ve kiralık daire, iş yeri ve dükkan arayanlarla mülk
+            sahiplerini doğru şekilde buluşturmak için çalışıyoruz.
+          </p>
+          <p class="lead-text">
+            Bir evin yalnızca metrekaresi ve fiyatı değil; konumu, çevresi, ulaşımı ve geleceği de
+            önemlidir. Bu yüzden her müşterimizle önce ihtiyacını dinliyor, sonra o ihtiyaca gerçekten
+            uyan seçenekleri birlikte değerlendiriyoruz. İlk görüşmeden tapu teslimine kadar sürecin her
+            adımında yanınızdayız.
+          </p>
+          <p class="lead-text">
+            Güncel ilanlarımızı sahibinden.com mağazamızda, ilan video turlarımızı ise Instagram
+            sayfamızda paylaşıyoruz.
+          </p>
+          <div class="regions">
+            <span class="regions-label">Çalıştığımız Bölgeler</span>
+            <ul>
+              <li>Adapazarı</li>
+              <li>Serdivan</li>
+              <li>Erenler</li>
+              <li>Arifiye</li>
+              <li>Hendek</li>
+              <li>Geyve</li>
+              <li>Kocaeli</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Neden ADADEM -->
+      <div class="why">
+        <h3 class="sub-title">Neden ADADEM?</h3>
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div class="why-item">
+              <i class="bi bi-map"></i>
+              <h4>Bölgeyi Tanıyoruz</h4>
+              <p>Adapazarı, Serdivan ve çevresindeki mahalleleri, fiyatları ve gelişen bölgeleri yakından
+                takip ediyoruz.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="why-item">
+              <i class="bi bi-graph-up"></i>
+              <h4>Doğru Fiyatlama</h4>
+              <p>Mülkünüzü bölgedeki güncel emsallere göre değerlendirip gerçekçi bir fiyat öneriyoruz.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="why-item">
+              <i class="bi bi-eye"></i>
+              <h4>Şeffaf Süreç</h4>
+              <p>Hizmet bedelini ve sürecin her adımını, işlem başlamadan önce açıkça paylaşıyoruz.</p>
+            </div>
+          </div>
+          <div class="col">
+            <div class="why-item">
+              <i class="bi bi-patch-check"></i>
+              <h4>Yetkili Emlak Ofisi</h4>
+              <p>Yetki Belgesi'ne (No: 5400028) sahip bir ofis olarak işlemlerimizi mevzuata uygun ve yazılı
+                sözleşmeyle yürütüyoruz.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Gayrimenkul rehberi -->
+      <div class="guide">
+        <h3 class="sub-title">Gayrimenkul Rehberi</h3>
+        <p class="guide-lead">Alırken, satarken ya da kiralarken dikkat etmeniz gereken temel noktalar:</p>
+        <div class="row row-cols-1 row-cols-lg-3 g-4">
+          <div class="col">
+            <div class="guide-card">
+              <h4><i class="bi bi-house-check"></i>Ev Alırken</h4>
+              <ul>
+                <li>Tapu kaydını ve üzerinde ipotek, haciz ya da şerh olup olmadığını kontrol edin.</li>
+                <li>Binanın iskân (yapı kullanma izni) durumunu öğrenin.</li>
+                <li>Aidat, site ve ortak alan giderlerini önceden sorun.</li>
+                <li>Krediyle alacaksanız evin krediye uygunluğunu ve ekspertiz değerini baştan öğrenin.</li>
+                <li>Tapu devri için zorunlu deprem sigortası (DASK) poliçesi gerektiğini unutmayın.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col">
+            <div class="guide-card">
+              <h4><i class="bi bi-tag"></i>Mülkünüzü Satarken</h4>
+              <ul>
+                <li>Doğru fiyatla başlayın; piyasanın üzerindeki ilanlar uzun süre bekler.</li>
+                <li>İyi fotoğraf ve video, ilanın ilgi görmesinde en büyük etkendir.</li>
+                <li>Tapu, iskân ve aidat bilgilerini hazır tutmak satışı hızlandırır.</li>
+                <li>Satış öncesi küçük bakım ve temizlik, evin algılanan değerini artırır.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col">
+            <div class="guide-card">
+              <h4><i class="bi bi-key"></i>Kiralarken &amp; Kiraya Verirken</h4>
+              <ul>
+                <li>Mutlaka yazılı bir kira sözleşmesi yapın.</li>
+                <li>Depozitoyu, demirbaşları ve evin teslim durumunu fotoğraflı bir tutanakla kayda alın.</li>
+                <li>Elektrik, su ve doğalgaz aboneliklerinin devrini teslimde birlikte yapın.</li>
+                <li>Kira artışlarının yasal sınırlar içinde yapılması gerektiğini unutmayın.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-5">
+          <p class="mb-3">Aklınıza takılan bir soru mu var? Ücretsiz danışmak için bize ulaşın.</p>
+          <a href="#iletisim" class="btn-line">Bize Ulaşın</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--* Ekibimiz -->
+  <section class="section" id="ekibimiz">
+    <div class="container">
+      <h2 class="title-spaced">Ekibimiz</h2>
+      <div class="title-line"></div>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 justify-content-center">
+        <div class="col">
+          <div class="team-card">
+            <div class="team-photo"><img src="./img/ekip-melih.jpg" alt="Melih Yılmaz" loading="lazy" /></div>
+            <h3>Melih Yılmaz</h3>
+            <span class="team-role">Ofis Sahibi (Broker)</span>
+            <a class="team-link" data-link="sahibinden" href="#" target="_blank" rel="noopener">İlanlarını Gör →</a>
+          </div>
+        </div>
+        <div class="col">
+          <div class="team-card">
+            <div class="team-photo"><img src="./img/ekip-erkan.jpg" alt="Erkan Turna" loading="lazy" /></div>
+            <h3>Erkan Turna</h3>
+            <span class="team-role">Gayrimenkul Danışmanı</span>
+            <a class="team-link" data-link="sahibinden" href="#" target="_blank" rel="noopener">İlanlarını Gör →</a>
+          </div>
+        </div>
+        <div class="col">
+          <div class="team-card">
+            <div class="team-photo"><img src="./img/ekip-deniz.jpg" alt="Özgür Deniz Şimşek" loading="lazy" /></div>
+            <h3>Özgür Deniz Şimşek</h3>
+            <span class="team-role">Gayrimenkul Danışmanı</span>
+            <a class="team-link" data-link="sahibinden" href="#" target="_blank" rel="noopener">İlanlarını Gör →</a>
+          </div>
+        </div>
+        <div class="col">
+          <div class="team-card">
+            <div class="team-photo"><img src="./img/ekip-irfan.jpg" alt="İrfan Kınalı" loading="lazy" /></div>
+            <h3>İrfan Kınalı</h3>
+            <span class="team-role">Gayrimenkul Danışmanı</span>
+            <a class="team-link" data-link="sahibinden" href="#" target="_blank" rel="noopener">İlanlarını Gör →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--* Hizmetler -->
+  <section class="section" id="hizmetler">
+    <div class="container">
+      <h2 class="title-spaced">Hizmetlerimiz</h2>
+      <div class="title-line"></div>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4 services">
+        <div class="col">
+          <div class="service">
+            <i class="bi bi-house-door"></i>
+            <h3>Satılık</h3>
+            <p>Daire, müstakil ev ve arsa alım-satım süreçlerinde danışmanlık.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="service">
+            <i class="bi bi-key"></i>
+            <h3>Kiralık</h3>
+            <p>Kiracı ve mülk sahibi için hızlı ve güvenli kiralama süreci.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="service">
+            <i class="bi bi-clipboard-data"></i>
+            <h3>Değerleme</h3>
+            <p>Bölgedeki emsal ilanlara göre mülkünüz için doğru fiyat önerisi.</p>
+          </div>
+        </div>
+        <div class="col">
+          <div class="service">
+            <i class="bi bi-file-earmark-text"></i>
+            <h3>Tapu &amp; Sözleşme</h3>
+            <p>Tapu, kira sözleşmesi ve kredi süreçlerinde yol gösterici destek.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--* Instagram bandı -->
+  <section class="insta-band">
+    <div class="container">
+      <i class="bi bi-instagram"></i>
+      <h2>@adademgayrimenkul</h2>
+      <p>Yeni ilanlarımızı ve ilan video turlarımızı Instagram'da paylaşıyoruz. Kaçırmamak için bizi takip
+        edin.</p>
+      <a data-link="instagram" href="#" target="_blank" rel="noopener" class="btn-red">Takip Et</a>
+    </div>
+  </section>
+
+  <!--* İletişim -->
+  <section class="section bg-paper pb-0" id="iletisim">
+    <div class="container">
+      <h2 class="title-spaced">İletişim</h2>
+      <div class="title-line"></div>
+      <div class="row g-4 g-lg-5 justify-content-center pb-5">
+        <div class="col-lg-5">
+          <p class="lead-text mb-4">
+            Satılık ya da kiralık bir ev mi arıyorsunuz, yoksa mülkünüzü mü değerlendirmek istiyorsunuz? Bize
+            ulaşın, en kısa sürede dönüş yapalım.
+          </p>
+          <ul class="list-unstyled contact-info">
+            <li><i class="bi bi-geo-alt"></i><a data-link="harita" href="#" target="_blank" rel="noopener"><span data-firma="adres"></span></a></li>
+            <li><i class="bi bi-telephone"></i><a data-link="tel" href="#"><span data-firma="telefon"></span></a></li>
+            <li><i class="bi bi-whatsapp"></i><a data-link="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp'tan
+                yazın</a></li>
+            <li data-varsa="eposta"><i class="bi bi-envelope"></i><a data-link="eposta" href="#"><span
+                  data-firma="eposta"></span></a></li>
+            <li><i class="bi bi-instagram"></i><a data-link="instagram" href="#" target="_blank"
+                rel="noopener">@adademgayrimenkul</a></li>
+            <li><i class="bi bi-shop"></i><a data-link="sahibinden" href="#" target="_blank"
+                rel="noopener">adademgayrimenkul.sahibinden.com</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-5">
+          <!-- Form gönderilince mesaj WhatsApp'ta hazır olarak açılır -->
+          <form class="contact-form" id="contactForm">
+            <input type="text" id="fAd" class="form-control mb-3" placeholder="Ad Soyad" required />
+            <input type="tel" id="fTel" class="form-control mb-3" placeholder="Telefon" required />
+            <select id="fKonu" class="form-control mb-3">
+              <option>Satılık ev arıyorum</option>
+              <option>Kiralık ev arıyorum</option>
+              <option>Mülkümü satmak istiyorum</option>
+              <option>Mülkümü kiraya vermek istiyorum</option>
+              <option>Diğer</option>
+            </select>
+            <textarea id="fMesaj" class="form-control mb-4" rows="3" placeholder="Mesajınız"></textarea>
+            <a id="formGonder" href="#" target="_blank" rel="noopener" class="btn-red"><i class="bi bi-whatsapp me-1"></i> WhatsApp ile Gönder</a>
+          </form>
+        </div>
+      </div>
+    </div>
+    <iframe class="map" id="harita" title="ADADEM Gayrimenkul konum" loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <!--* Footer -->
+  <footer>
+    <div class="footer-main">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <a href="#anasayfa"><img src="./img/adadem-logo.png" class="brand-logo mb-3" alt="ADADEM Gayrimenkul" /></a>
+            <p class="footer-text">
+              Adapazarı merkezli gayrimenkul ofisimizle Serdivan, Erenler, Arifiye ve çevresinde satılık ve
+              kiralık gayrimenkul danışmanlığı veriyoruz.
+            </p>
+            <div class="footer-social">
+              <a data-link="instagram" href="#" target="_blank" rel="noopener" aria-label="Instagram"><i
+                  class="bi bi-instagram"></i></a>
+              <a data-link="whatsapp" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+                  class="bi bi-whatsapp"></i></a>
+              <a data-link="sahibinden" href="#" target="_blank" rel="noopener" aria-label="sahibinden.com"><i
+                  class="bi bi-shop"></i></a>
+            </div>
+          </div>
+          <div class="col-6 col-lg-3 offset-lg-1">
+            <h5>Menü</h5>
+            <ul class="footer-menu">
+              <li><a href="#anasayfa">Anasayfa</a></li>
+              <li><a href="#ofisimiz">Ofisimiz</a></li>
+              <li><a href="#hakkimizda">Hakkımızda</a></li>
+              <li><a href="#ekibimiz">Ekibimiz</a></li>
+              <li><a href="#hizmetler">Hizmetler</a></li>
+              <li><a href="#iletisim">İletişim</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5>İletişim</h5>
+            <ul class="footer-contact">
+              <li><i class="bi bi-geo-alt"></i><a data-link="harita" href="#" target="_blank" rel="noopener"><span
+                    data-firma="adres"></span></a></li>
+              <li><i class="bi bi-telephone"></i><a data-link="tel" href="#"><span data-firma="telefon"></span></a></li>
+              <li><i class="bi bi-whatsapp"></i><a data-link="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp'tan
+                  yazın</a></li>
+              <li><i class="bi bi-patch-check"></i><span>Yetki Belge No: 5400028</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="yil"></span> ADADEM Gayrimenkul · Adapazarı / Sakarya · Tüm hakları saklıdır.
+    </div>
+  </footer>
+
+  <a data-link="whatsapp" href="#" class="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <script>
+    /* =========================================================
+       FİRMA BİLGİLERİ — sadece burayı düzenleyin.
+       Sitedeki tüm telefon, adres ve linkler buradan dolar.
+       ========================================================= */
+    const FIRMA = {
+      telefon: "0 (532) 736 91 89",
+      whatsapp: "905327369189",           // Başında 90, boşluksuz
+      eposta: "",                         // Varsa yazın; boş kalırsa sitede gizlenir
+      adres: "Yağcılar Mah. Kanal Sk. No:6, 54100 Adapazarı / Sakarya",
+      kisaAdres: "Adapazarı / Sakarya",
+      haritaKonum: "40.7825784,30.411453", // Haritadaki işaretin konumu
+      haritaLink: "https://www.google.com/maps/place/ADADEM+GAYR%C4%B0MENKUL/@40.7825784,30.411453,17z/data=!4m6!3m5!1s0x409df700508a3523:0x90553e2f77057bf2!8m2!3d40.7825784!4d30.411453",
+      instagram: "https://www.instagram.com/adademgayrimenkul/",
+      sahibinden: "https://adademgayrimenkul.sahibinden.com/"
+    };
+
+    /* ---------- Aşağıyı değiştirmenize gerek yok ---------- */
+    document.querySelectorAll("[data-firma]").forEach((el) => {
+      el.textContent = FIRMA[el.dataset.firma] || "";
+    });
+    document.querySelectorAll("[data-varsa]").forEach((el) => {
+      if (!FIRMA[el.dataset.varsa]) el.remove();
+    });
+    const linkler = {
+      tel: "tel:" + FIRMA.telefon.replace(/[^\d+]/g, ""),
+      whatsapp: "https://wa.me/" + FIRMA.whatsapp,
+      eposta: "mailto:" + FIRMA.eposta,
+      instagram: FIRMA.instagram,
+      sahibinden: FIRMA.sahibinden,
+      harita: FIRMA.haritaLink
+    };
+    document.querySelectorAll("[data-link]").forEach((el) => {
+      el.href = linkler[el.dataset.link];
+    });
+    const harita = document.getElementById("harita");
+    if (harita) harita.src =
+      "https://maps.google.com/maps?q=" + encodeURIComponent(FIRMA.haritaKonum) + "&z=16&output=embed";
+
+    // Form → WhatsApp mesajı (yazdıkça butonun linki güncellenir)
+    const form = document.getElementById("contactForm");
+    const gonder = document.getElementById("formGonder");
+    function formLinki() {
+      const metin =
+        `Merhaba, ben ${document.getElementById("fAd").value}.\n` +
+        `Konu: ${document.getElementById("fKonu").value}\n` +
+        `Telefon: ${document.getElementById("fTel").value}\n` +
+        document.getElementById("fMesaj").value;
+      gonder.href = linkler.whatsapp + "?text=" + encodeURIComponent(metin);
+    }
+    form.addEventListener("input", formLinki);
+    form.addEventListener("submit", (e) => e.preventDefault());
+    formLinki();
+
+    // Header gölgesi ve mobil menü
+    const header = document.getElementById("siteHeader");
+    window.addEventListener("scroll", () => header.classList.toggle("scrolled", window.scrollY > 10), { passive: true });
+    const menu = document.getElementById("navbarNav");
+    menu.querySelectorAll(".nav-link").forEach((l) =>
+      l.addEventListener("click", () => {
+        if (menu.classList.contains("show")) bootstrap.Collapse.getOrCreateInstance(menu).hide();
+      })
+    );
+
+    // Aktif menü
+    const navLinks = document.querySelectorAll("#navbarNav .nav-link");
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting)
+          navLinks.forEach((l) => l.classList.toggle("active", l.getAttribute("href") === "#" + en.target.id));
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    navLinks.forEach((l) => {
+      const s = document.querySelector(l.getAttribute("href"));
+      if (s) spy.observe(s);
+    });
+
+    document.getElementById("yil").textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
