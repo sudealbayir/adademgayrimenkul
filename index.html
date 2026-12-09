@@ -183,6 +183,54 @@
     </div>
   </div>
 
+  <!--* Ne arıyorsunuz? (kayan kartlar, tıklayınca WhatsApp) -->
+  <section class="section needs" id="talepler">
+    <div class="container">
+      <h2 class="title-spaced">Size Nasıl Yardımcı Olabiliriz?</h2>
+      <div class="title-line"></div>
+      <p class="needs-lead">Bizlere ulaşın, size yardımcı olalım.</p>
+    </div>
+    <div class="needs-marquee">
+      <div class="needs-track" id="needsTrack">
+          <a class="need-card" data-wa="Merhaba, evimi satmak istiyorum. Bilgi alabilir miyim?" href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-house-up"></i></span>
+            <span class="need-title">Evimi satmak istiyorum</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+          <a class="need-card" data-wa="Merhaba, evimi kiraya vermek istiyorum. Bilgi alabilir miyim?" href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-key"></i></span>
+            <span class="need-title">Evimi kiraya vermek istiyorum</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+          <a class="need-card" data-wa="Merhaba, satılık ev arıyorum. Uygun seçenekleriniz var mı?" href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-house-heart"></i></span>
+            <span class="need-title">Satılık ev arıyorum</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+          <a class="need-card" data-wa="Merhaba, kiralık ev arıyorum. Uygun seçenekleriniz var mı?" href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-search"></i></span>
+            <span class="need-title">Kiralık ev arıyorum</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+          <a class="need-card" data-wa="Merhaba, arsa / arazi hakkında bilgi almak istiyorum." href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-tree"></i></span>
+            <span class="need-title">Arsa veya arazi arıyorum</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+          <a class="need-card" data-wa="Merhaba, mülkümün değerini öğrenmek istiyorum." href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-calculator"></i></span>
+            <span class="need-title">Mülkümün değerini öğrenmek istiyorum</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+          <a class="need-card" data-wa="Merhaba, tapu takip işlemleri hakkında bilgi almak istiyorum." href="#" target="_blank" rel="noopener">
+            <span class="need-icon"><i class="bi bi-file-earmark-check"></i></span>
+            <span class="need-title">Tapu takip işlemleri</span>
+            <span class="need-cta">WhatsApp'tan yaz →</span>
+          </a>
+      </div>
+    </div>
+  </section>
+
   <!--* Yeni ofisimiz (video) -->
   <section class="section" id="ofisimiz">
     <div class="container">
@@ -575,6 +623,22 @@
     const harita = document.getElementById("harita");
     if (harita) harita.src =
       "https://maps.google.com/maps?q=" + encodeURIComponent(FIRMA.haritaKonum) + "&z=16&output=embed";
+
+    // "Size nasıl yardımcı olabiliriz" kartları → hazır WhatsApp mesajı
+    document.querySelectorAll("[data-wa]").forEach((el) => {
+      el.href = linkler.whatsapp + "?text=" + encodeURIComponent(el.dataset.wa);
+    });
+    // Kartları çoğaltıp sonsuz kayan şerit yap (hareket azaltma tercihi yoksa)
+    const needsTrack = document.getElementById("needsTrack");
+    if (needsTrack && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      [...needsTrack.children].forEach((kart) => {
+        const kopya = kart.cloneNode(true);
+        kopya.setAttribute("aria-hidden", "true");
+        kopya.tabIndex = -1;
+        needsTrack.appendChild(kopya);
+      });
+      needsTrack.classList.add("is-moving");
+    }
 
     // Form → WhatsApp mesajı (yazdıkça butonun linki güncellenir)
     const form = document.getElementById("contactForm");
