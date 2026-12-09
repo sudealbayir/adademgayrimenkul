@@ -849,11 +849,14 @@ img {
 }
 
 .need-card {
+  position: relative;
+  overflow: hidden;
   flex: none;
   width: 230px;
   min-height: 210px;
   background: #fff;
   border: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
   padding: 28px 22px 22px;
   display: flex;
   flex-direction: column;
@@ -868,38 +871,82 @@ img {
 .need-card:focus-visible {
   transform: translateY(-6px);
   border-color: var(--red);
-  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 0 0 1px var(--red), 0 16px 32px rgba(173, 31, 22, 0.22);
   color: var(--ink);
 }
 
+/* kartların üzerinden geçen ışık */
+.need-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -80%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(115deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+  animation: need-shine 5s ease-in-out infinite;
+}
+
+.need-card:nth-child(2n)::after { animation-delay: 1.25s; }
+.need-card:nth-child(3n)::after { animation-delay: 2.5s; }
+.need-card:nth-child(5n)::after { animation-delay: 3.75s; }
+
+@keyframes need-shine {
+  0% { left: -80%; }
+  30%, 100% { left: 140%; }
+}
+
 .need-icon {
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  background: var(--red);
-  color: #fff;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--red);
+  color: var(--red);
   display: grid;
   place-items: center;
-  font-size: 1.5rem;
-  margin-bottom: 18px;
+  font-size: 1.45rem;
+  margin-bottom: 20px;
+  transition: background 0.25s, color 0.25s;
+}
+
+.need-card:hover .need-icon,
+.need-card:focus-visible .need-icon {
+  background: var(--red);
+  color: #fff;
 }
 
 .need-title {
-  font-size: 1.02rem;
+  font-size: 0.88rem;
   font-weight: 500;
-  line-height: 1.4;
-  margin-bottom: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  line-height: 1.55;
+  margin-bottom: 16px;
 }
 
 .need-cta {
   margin-top: auto;
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
+  padding-top: 12px;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #1a9e4b;
+  color: var(--muted);
+  transition: color 0.25s;
+}
+
+.need-card:hover .need-cta,
+.need-card:focus-visible .need-cta {
+  color: var(--red);
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .need-card::after {
+    animation: none;
+  }
+
   .needs-marquee {
     overflow-x: auto;
     -webkit-mask-image: none;
